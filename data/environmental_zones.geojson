@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ENV-INDRODA",
+        "name": "Indroda Nature & Dinosaur Park",
+        "leisure": "nature_reserve"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.665,
+              23.195
+            ],
+            [
+              72.685,
+              23.195
+            ],
+            [
+              72.685,
+              23.215
+            ],
+            [
+              72.665,
+              23.215
+            ],
+            [
+              72.665,
+              23.195
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ENV-CAPITAL-GREEN",
+        "name": "Sector 1 Forest Conservation Belt",
+        "leisure": "park"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.63,
+              23.205
+            ],
+            [
+              72.645,
+              23.205
+            ],
+            [
+              72.645,
+              23.215
+            ],
+            [
+              72.63,
+              23.215
+            ],
+            [
+              72.63,
+              23.205
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

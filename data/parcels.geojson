@@ -1,0 +1,1085 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS17-FP363",
+        "area_sqm": 18500,
+        "ownership": "Government (Irrigation Dept)",
+        "zone_type": "Special Infrastructure"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.68005176236468,
+              23.20212916012899
+            ],
+            [
+              72.68185176236469,
+              23.20212916012899
+            ],
+            [
+              72.68185176236469,
+              23.20392916012899
+            ],
+            [
+              72.68005176236468,
+              23.20392916012899
+            ],
+            [
+              72.68005176236468,
+              23.20212916012899
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS7-FP568",
+        "area_sqm": 8500,
+        "ownership": "Clear Private Title",
+        "zone_type": "Special Infrastructure"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.61091062210023,
+              23.24666652377487
+            ],
+            [
+              72.61271062210024,
+              23.24666652377487
+            ],
+            [
+              72.61271062210024,
+              23.24846652377487
+            ],
+            [
+              72.61091062210023,
+              23.24846652377487
+            ],
+            [
+              72.61091062210023,
+              23.24666652377487
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS14-FP228",
+        "area_sqm": 3500,
+        "ownership": "Government (Vacant)",
+        "zone_type": "Public / Semi-Public"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.63922205139342,
+              23.193732826961536
+            ],
+            [
+              72.64102205139342,
+              23.193732826961536
+            ],
+            [
+              72.64102205139342,
+              23.195532826961536
+            ],
+            [
+              72.63922205139342,
+              23.195532826961536
+            ],
+            [
+              72.63922205139342,
+              23.193732826961536
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS16-FP807",
+        "area_sqm": 18500,
+        "ownership": "Government (Irrigation Dept)",
+        "zone_type": "Special Infrastructure"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.66837998544946,
+              23.214834056240033
+            ],
+            [
+              72.67017998544947,
+              23.214834056240033
+            ],
+            [
+              72.67017998544947,
+              23.216634056240032
+            ],
+            [
+              72.66837998544946,
+              23.216634056240032
+            ],
+            [
+              72.66837998544946,
+              23.214834056240033
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS10-FP388",
+        "area_sqm": 8500,
+        "ownership": "Government (Irrigation Dept)",
+        "zone_type": "Residential_R1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.63211763241144,
+              23.233843484887696
+            ],
+            [
+              72.63391763241144,
+              23.233843484887696
+            ],
+            [
+              72.63391763241144,
+              23.235643484887696
+            ],
+            [
+              72.63211763241144,
+              23.235643484887696
+            ],
+            [
+              72.63211763241144,
+              23.233843484887696
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS12-FP263",
+        "area_sqm": 18500,
+        "ownership": "Clear Private Title",
+        "zone_type": "Residential_R1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.63704061508959,
+              23.229103791784276
+            ],
+            [
+              72.63884061508959,
+              23.229103791784276
+            ],
+            [
+              72.63884061508959,
+              23.230903791784275
+            ],
+            [
+              72.63704061508959,
+              23.230903791784275
+            ],
+            [
+              72.63704061508959,
+              23.229103791784276
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS15-FP971",
+        "area_sqm": 3500,
+        "ownership": "Government (Irrigation Dept)",
+        "zone_type": "Special Infrastructure"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.62387483162055,
+              23.25348073387165
+            ],
+            [
+              72.62567483162056,
+              23.25348073387165
+            ],
+            [
+              72.62567483162056,
+              23.25528073387165
+            ],
+            [
+              72.62387483162055,
+              23.25528073387165
+            ],
+            [
+              72.62387483162055,
+              23.25348073387165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS6-FP410",
+        "area_sqm": 12000,
+        "ownership": "Government (Education Dept)",
+        "zone_type": "Public / Semi-Public"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.6789211859319,
+              23.244778227825137
+            ],
+            [
+              72.6807211859319,
+              23.244778227825137
+            ],
+            [
+              72.6807211859319,
+              23.246578227825136
+            ],
+            [
+              72.6789211859319,
+              23.246578227825136
+            ],
+            [
+              72.6789211859319,
+              23.244778227825137
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS13-FP332",
+        "area_sqm": 18500,
+        "ownership": "Government (Education Dept)",
+        "zone_type": "Special Infrastructure"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.62889150870353,
+              23.232567794501293
+            ],
+            [
+              72.63069150870353,
+              23.232567794501293
+            ],
+            [
+              72.63069150870353,
+              23.234367794501292
+            ],
+            [
+              72.62889150870353,
+              23.234367794501292
+            ],
+            [
+              72.62889150870353,
+              23.232567794501293
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS16-FP977",
+        "area_sqm": 12000,
+        "ownership": "Government (Vacant)",
+        "zone_type": "Public / Semi-Public"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.62459812973628,
+              23.257280679808094
+            ],
+            [
+              72.62639812973629,
+              23.257280679808094
+            ],
+            [
+              72.62639812973629,
+              23.259080679808093
+            ],
+            [
+              72.62459812973628,
+              23.259080679808093
+            ],
+            [
+              72.62459812973628,
+              23.257280679808094
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS8-FP679",
+        "area_sqm": 3500,
+        "ownership": "Government (Irrigation Dept)",
+        "zone_type": "Residential_R1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.6662999907355,
+              23.197858489782444
+            ],
+            [
+              72.6680999907355,
+              23.197858489782444
+            ],
+            [
+              72.6680999907355,
+              23.199658489782443
+            ],
+            [
+              72.6662999907355,
+              23.199658489782443
+            ],
+            [
+              72.6662999907355,
+              23.197858489782444
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS6-FP265",
+        "area_sqm": 3500,
+        "ownership": "Government (Vacant)",
+        "zone_type": "Residential_R1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.64965377571613,
+              23.21019124393288
+            ],
+            [
+              72.65145377571613,
+              23.21019124393288
+            ],
+            [
+              72.65145377571613,
+              23.21199124393288
+            ],
+            [
+              72.64965377571613,
+              23.21199124393288
+            ],
+            [
+              72.64965377571613,
+              23.21019124393288
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS5-FP464",
+        "area_sqm": 3500,
+        "ownership": "Government (Vacant)",
+        "zone_type": "Residential_R1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.63746975518497,
+              23.23832191375571
+            ],
+            [
+              72.63926975518497,
+              23.23832191375571
+            ],
+            [
+              72.63926975518497,
+              23.240121913755708
+            ],
+            [
+              72.63746975518497,
+              23.240121913755708
+            ],
+            [
+              72.63746975518497,
+              23.23832191375571
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS6-FP362",
+        "area_sqm": 5200,
+        "ownership": "Government (Vacant)",
+        "zone_type": "Public / Semi-Public"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.68206397503498,
+              23.229813799058984
+            ],
+            [
+              72.68386397503498,
+              23.229813799058984
+            ],
+            [
+              72.68386397503498,
+              23.231613799058984
+            ],
+            [
+              72.68206397503498,
+              23.231613799058984
+            ],
+            [
+              72.68206397503498,
+              23.229813799058984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS6-FP880",
+        "area_sqm": 12000,
+        "ownership": "Government (Vacant)",
+        "zone_type": "Residential_R1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.6760007763475,
+              23.216119421652245
+            ],
+            [
+              72.6778007763475,
+              23.216119421652245
+            ],
+            [
+              72.6778007763475,
+              23.217919421652244
+            ],
+            [
+              72.6760007763475,
+              23.217919421652244
+            ],
+            [
+              72.6760007763475,
+              23.216119421652245
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS18-FP312",
+        "area_sqm": 18500,
+        "ownership": "Government (Vacant)",
+        "zone_type": "Public / Semi-Public"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.61500856128815,
+              23.254835113381194
+            ],
+            [
+              72.61680856128815,
+              23.254835113381194
+            ],
+            [
+              72.61680856128815,
+              23.256635113381193
+            ],
+            [
+              72.61500856128815,
+              23.256635113381193
+            ],
+            [
+              72.61500856128815,
+              23.254835113381194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS15-FP858",
+        "area_sqm": 5200,
+        "ownership": "Government (Irrigation Dept)",
+        "zone_type": "Public / Semi-Public"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.63030536298695,
+              23.203282476259755
+            ],
+            [
+              72.63210536298695,
+              23.203282476259755
+            ],
+            [
+              72.63210536298695,
+              23.205082476259754
+            ],
+            [
+              72.63030536298695,
+              23.205082476259754
+            ],
+            [
+              72.63030536298695,
+              23.203282476259755
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS9-FP952",
+        "area_sqm": 8500,
+        "ownership": "Clear Private Title",
+        "zone_type": "Special Infrastructure"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.68584801769747,
+              23.238357330018278
+            ],
+            [
+              72.68764801769747,
+              23.238357330018278
+            ],
+            [
+              72.68764801769747,
+              23.240157330018278
+            ],
+            [
+              72.68584801769747,
+              23.240157330018278
+            ],
+            [
+              72.68584801769747,
+              23.238357330018278
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS16-FP629",
+        "area_sqm": 5200,
+        "ownership": "Government (Irrigation Dept)",
+        "zone_type": "Special Infrastructure"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.6764298198463,
+              23.243622589095036
+            ],
+            [
+              72.67822981984631,
+              23.243622589095036
+            ],
+            [
+              72.67822981984631,
+              23.245422589095035
+            ],
+            [
+              72.6764298198463,
+              23.245422589095035
+            ],
+            [
+              72.6764298198463,
+              23.243622589095036
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS3-FP564",
+        "area_sqm": 3500,
+        "ownership": "Government (Education Dept)",
+        "zone_type": "Special Infrastructure"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.66487376667362,
+              23.19186120152892
+            ],
+            [
+              72.66667376667363,
+              23.19186120152892
+            ],
+            [
+              72.66667376667363,
+              23.19366120152892
+            ],
+            [
+              72.66487376667362,
+              23.19366120152892
+            ],
+            [
+              72.66487376667362,
+              23.19186120152892
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS6-FP367",
+        "area_sqm": 5200,
+        "ownership": "Government (Vacant)",
+        "zone_type": "Residential_R1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.62255378396611,
+              23.259658907451488
+            ],
+            [
+              72.62435378396611,
+              23.259658907451488
+            ],
+            [
+              72.62435378396611,
+              23.261458907451487
+            ],
+            [
+              72.62255378396611,
+              23.261458907451487
+            ],
+            [
+              72.62255378396611,
+              23.259658907451488
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS1-FP425",
+        "area_sqm": 3500,
+        "ownership": "Clear Private Title",
+        "zone_type": "Residential_R1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.6190374666793,
+              23.24645316741416
+            ],
+            [
+              72.6208374666793,
+              23.24645316741416
+            ],
+            [
+              72.6208374666793,
+              23.24825316741416
+            ],
+            [
+              72.6190374666793,
+              23.24825316741416
+            ],
+            [
+              72.6190374666793,
+              23.24645316741416
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS10-FP121",
+        "area_sqm": 8500,
+        "ownership": "Government (Education Dept)",
+        "zone_type": "Residential_R1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.61237697651516,
+              23.217160447837838
+            ],
+            [
+              72.61417697651517,
+              23.217160447837838
+            ],
+            [
+              72.61417697651517,
+              23.218960447837837
+            ],
+            [
+              72.61237697651516,
+              23.218960447837837
+            ],
+            [
+              72.61237697651516,
+              23.217160447837838
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS10-FP842",
+        "area_sqm": 5200,
+        "ownership": "Government (Education Dept)",
+        "zone_type": "Public / Semi-Public"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.68902219244224,
+              23.253613587911836
+            ],
+            [
+              72.69082219244224,
+              23.253613587911836
+            ],
+            [
+              72.69082219244224,
+              23.255413587911836
+            ],
+            [
+              72.68902219244224,
+              23.255413587911836
+            ],
+            [
+              72.68902219244224,
+              23.253613587911836
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS14-FP421",
+        "area_sqm": 18500,
+        "ownership": "Government (Irrigation Dept)",
+        "zone_type": "Public / Semi-Public"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.62560439628254,
+              23.19742573855864
+            ],
+            [
+              72.62740439628254,
+              23.19742573855864
+            ],
+            [
+              72.62740439628254,
+              23.19922573855864
+            ],
+            [
+              72.62560439628254,
+              23.19922573855864
+            ],
+            [
+              72.62560439628254,
+              23.19742573855864
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS3-FP172",
+        "area_sqm": 8500,
+        "ownership": "Government (Irrigation Dept)",
+        "zone_type": "Special Infrastructure"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.6403331572821,
+              23.222325800981366
+            ],
+            [
+              72.6421331572821,
+              23.222325800981366
+            ],
+            [
+              72.6421331572821,
+              23.224125800981366
+            ],
+            [
+              72.6403331572821,
+              23.224125800981366
+            ],
+            [
+              72.6403331572821,
+              23.222325800981366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS3-FP266",
+        "area_sqm": 8500,
+        "ownership": "Government (Irrigation Dept)",
+        "zone_type": "Residential_R1"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.64964943990115,
+              23.205555393864355
+            ],
+            [
+              72.65144943990116,
+              23.205555393864355
+            ],
+            [
+              72.65144943990116,
+              23.207355393864354
+            ],
+            [
+              72.64964943990115,
+              23.207355393864354
+            ],
+            [
+              72.64964943990115,
+              23.205555393864355
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS8-FP298",
+        "area_sqm": 8500,
+        "ownership": "Government (Vacant)",
+        "zone_type": "Public / Semi-Public"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.6519769115184,
+              23.240790145731562
+            ],
+            [
+              72.6537769115184,
+              23.240790145731562
+            ],
+            [
+              72.6537769115184,
+              23.242590145731562
+            ],
+            [
+              72.6519769115184,
+              23.242590145731562
+            ],
+            [
+              72.6519769115184,
+              23.240790145731562
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS4-FP712",
+        "area_sqm": 5200,
+        "ownership": "Government (Irrigation Dept)",
+        "zone_type": "Special Infrastructure"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.62401580492205,
+              23.256447576469448
+            ],
+            [
+              72.62581580492206,
+              23.256447576469448
+            ],
+            [
+              72.62581580492206,
+              23.258247576469447
+            ],
+            [
+              72.62401580492205,
+              23.258247576469447
+            ],
+            [
+              72.62401580492205,
+              23.256447576469448
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "parcel_id": "GNR-TPS9-FP467",
+        "area_sqm": 8500,
+        "ownership": "Clear Private Title",
+        "zone_type": "Public / Semi-Public"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.68665187700269,
+              23.20856336492916
+            ],
+            [
+              72.68845187700269,
+              23.20856336492916
+            ],
+            [
+              72.68845187700269,
+              23.210363364929158
+            ],
+            [
+              72.68665187700269,
+              23.210363364929158
+            ],
+            [
+              72.68665187700269,
+              23.20856336492916
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

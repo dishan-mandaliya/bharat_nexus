@@ -1,0 +1,87 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ROAD-CH0",
+        "name": "CH Road (Central Axis)",
+        "highway": "primary",
+        "width_m": 30
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.62,
+            23.2
+          ],
+          [
+            72.64,
+            23.22
+          ],
+          [
+            72.66,
+            23.24
+          ],
+          [
+            72.68,
+            23.26
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ROAD-GH",
+        "name": "GH Road Corridor",
+        "highway": "primary",
+        "width_m": 24
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.63,
+            23.26
+          ],
+          [
+            72.645,
+            23.23
+          ],
+          [
+            72.66,
+            23.2
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ROAD-SGHWY",
+        "name": "Gandhinagar-Ahmedabad Arterial",
+        "highway": "trunk",
+        "width_m": 45
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            72.6,
+            23.18
+          ],
+          [
+            72.62,
+            23.22
+          ],
+          [
+            72.64,
+            23.27
+          ]
+        ]
+      }
+    }
+  ]
+}

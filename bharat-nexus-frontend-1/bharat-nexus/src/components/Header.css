@@ -1,0 +1,130 @@
+.app-header {
+  position: fixed;
+  top: 18px;
+  left: 18px;
+  right: 18px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 9px 12px 9px 14px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  backdrop-filter: blur(14px) saturate(1.1);
+  box-shadow: 0 1px 2px rgba(var(--shadow-color), 0.04), 0 12px 30px -14px rgba(var(--shadow-color), 0.18);
+}
+
+.app-header__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.app-header__logo {
+  height: 26px;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
+}
+
+.app-header__tagline {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--ink-faint);
+  white-space: nowrap;
+  padding-left: 10px;
+  border-left: 1px solid var(--border);
+  display: none;
+}
+
+@media (min-width: 720px) {
+  .app-header__tagline {
+    display: inline-block;
+  }
+}
+
+.app-header__controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hdr-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  border: 1px solid transparent;
+  background: var(--surface-sunken);
+  color: var(--ink-soft);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.hdr-btn--search {
+  padding: 0 8px 0 14px;
+  font-size: 13px;
+  color: var(--ink-faint);
+  width: 44px;
+  overflow: hidden;
+  justify-content: flex-start;
+}
+
+@media (min-width: 620px) {
+  .hdr-btn--search {
+    width: 260px;
+  }
+}
+
+.hdr-btn--search span {
+  white-space: nowrap;
+  flex: 1;
+  text-align: left;
+  display: none;
+}
+
+@media (min-width: 620px) {
+  .hdr-btn--search span {
+    display: inline;
+  }
+}
+
+.hdr-btn__kbd {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ink-faint);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 2px 6px;
+  display: none;
+}
+
+@media (min-width: 620px) {
+  .hdr-btn__kbd {
+    display: inline-block;
+  }
+}
+
+.hdr-btn:hover {
+  background: #ffffff;
+  border-color: var(--border);
+  color: var(--ink);
+}
+
+.hdr-btn--icon {
+  width: 36px;
+  padding: 0;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hdr-btn--icon.is-active {
+  background: var(--ink);
+  color: #fff;
+}

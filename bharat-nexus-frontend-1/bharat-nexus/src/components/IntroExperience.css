@@ -1,0 +1,91 @@
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #05070c;
+  overflow: hidden;
+}
+
+.intro__video-layer {
+  position: absolute;
+  inset: 0;
+  opacity: 1;
+  transition: opacity 900ms ease;
+}
+
+.intro__video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.intro__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(5, 7, 12, 0.15) 0%, rgba(5, 7, 12, 0) 30%, rgba(5, 7, 12, 0.55) 100%);
+}
+
+.intro__logo-layer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(1.08);
+  transition: opacity 700ms ease, transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.intro__emblem {
+  width: min(30vw, 220px);
+  height: auto;
+  filter: drop-shadow(0 10px 40px rgba(0, 0, 0, 0.35));
+}
+
+.intro__skip {
+  position: absolute;
+  right: 28px;
+  bottom: 28px;
+  z-index: 2;
+  padding: 9px 16px;
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: rgba(255, 255, 255, 0.88);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+  cursor: pointer;
+  transition: background 200ms ease, border-color 200ms ease;
+}
+
+.intro__skip:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.36);
+}
+
+/* Phase: logo — video recedes, emblem takes the stage */
+.intro--logo .intro__video-layer {
+  opacity: 0;
+}
+
+.intro--logo .intro__logo-layer {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Phase: leaving — emblem settles down toward the header, whole intro fades */
+.intro--leaving {
+  opacity: 0;
+  transition: opacity 650ms ease;
+}
+
+.intro--leaving .intro__logo-layer {
+  opacity: 0;
+  transform: scale(0.62) translateY(-6vh);
+  transition: opacity 600ms ease, transform 650ms cubic-bezier(0.4, 0, 0.2, 1);
+}

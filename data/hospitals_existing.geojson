@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "HOSP-CIVIL-GNR",
+        "name": "GMERS Civil Hospital Gandhinagar",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.642,
+          23.225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "HOSP-SEC21-CH",
+        "name": "Sector 21 Community Health Centre",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.651,
+          23.238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "HOSP-SEC2-CLINIC",
+        "name": "Urban Health Center Sector 2",
+        "amenity": "clinic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.631,
+          23.212
+        ]
+      }
+    }
+  ]
+}
